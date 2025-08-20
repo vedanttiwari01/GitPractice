@@ -1,0 +1,1 @@
+hello, this is a c file and nothing is inside it.
